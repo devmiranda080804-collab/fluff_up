@@ -1,0 +1,39 @@
+name: fluff_up
+description: FluffUp - Pet Grooming App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pinput: ^3.0.1
+  crypto: ^3.0.3
+  http: ^1.2.0
+  sqflite: ^2.3.2
+  shared_preferences: ^2.2.2
+  path: ^1.9.0
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+  flutter_stripe: ^10.1.1
+  connectivity_plus: ^5.0.2
+  flutter_secure_storage: ^9.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo_icon.png
+    - assets/images/onboarding_dog.png
+    - assets/images/onboarding_walk.png
+    - assets/images/onboarding_cat.png
